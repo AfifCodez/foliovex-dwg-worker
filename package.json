@@ -1,0 +1,9 @@
+{
+  "name": "foliovex-dwg-worker",
+  "version": "1.0.0",
+  "private": true,
+  "description": "DWG to DXF Web Worker used by foliovex.com (LibreDWG compiled to WebAssembly)",
+  "license": "GPL-3.0-or-later",
+  "scripts": { "build": "sh build.sh" },
+  "devDependencies": { "@mlightcad/libredwg-web": "0.10.1", "esbuild": "0.27.2" }
+}
